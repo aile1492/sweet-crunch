@@ -105,4 +105,4 @@ npm run cap:android
 
 - [웹에서 실행](https://aile1492.github.io/sweet-crunch/)
 - [Notion 상세 페이지](https://app.notion.com/p/34213eca65878176b367f96fc2f7ef0d)
-- [전체 포트폴리오](https://app.notion.com/p/33413eca6587815c98e5da909b315272)
+- [전체 포트폴리오](https://aile1492.notion.site/AI-Game-Development-Portfolio-33413eca6587815c98e5da909b315272)

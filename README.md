@@ -104,5 +104,5 @@ npm run cap:android
 ## 링크
 
 - [웹에서 실행](https://aile1492.github.io/sweet-crunch/)
-- [Notion 상세 페이지](https://app.notion.com/p/34213eca65878176b367f96fc2f7ef0d)
+- [Game QA Agent 연동 사례 (Notion)](https://aile1492.notion.site/3c513eca658781709d09e16b1645dbf1)
 - [전체 포트폴리오](https://aile1492.notion.site/AI-Game-Development-Portfolio-33413eca6587815c98e5da909b315272)
